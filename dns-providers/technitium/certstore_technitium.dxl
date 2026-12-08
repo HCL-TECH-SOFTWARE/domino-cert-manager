@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!DOCTYPE database SYSTEM 'xmlschemas/domino_12_0_2.dtd'>
+<database xmlns='http://www.lotus.com/dxl' version='12.0' maintenanceversion='2.0'
+ replicaid='C1258A6D0E35C8CE' path='CN=SaasTest1/O=QNTest!!certstore.nsf'
+ title='Certificate Store' fromtemplate='StdCertificateStore' maintainunread='false'
+ increasemaxfields='true' copyprofiledocswithdesign='true' showinopendialog='false'
+ advancedtemplate='true'>
+<databaseinfo dbid='C1258B3F002F859C' odsversion='55' diskspace='2883584'
+ percentused='94.3181818181818' numberofdocuments='52'><datamodified><datetime
+>20261208T140549,29+01</datetime></datamodified><designmodified><datetime
+>20261208T131641,03+01</datetime></designmodified></databaseinfo>
+<launchsettings><noteslaunch whenopened='openframeset' frameset='MainFrameset'/></launchsettings>
+<document form='DnsProviderConfig'>
+<noteinfo noteid='932' unid='050394125B8CB79DC1258EBC005AB6B4' sequence='30'>
+<created><datetime>20261127T173050,12+01</datetime></created>
+<modified><datetime>20261208T140549,29+01</datetime></modified>
+<revised><datetime>20261208T140549,28+01</datetime></revised>
+<lastaccessed><datetime>20261208T140549,28+01</datetime></lastaccessed>
+<addedtofile><datetime>20261127T180157,88+01</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=Administrator/O=QNTest</name></updatedby>
+<revisions><datetime>20261127T180157,88+01</datetime><datetime>20261127T180538,06+01</datetime><datetime
+>20261127T181313,42+01</datetime><datetime>20261127T181852,27+01</datetime><datetime
+>20261207T145932,69+01</datetime><datetime>20261207T150200,62+01</datetime><datetime
+>20261207T151325,13+01</datetime><datetime>20261207T151651,72+01</datetime><datetime
+>20261207T151929,49+01</datetime><datetime>20261207T152121,74+01</datetime><datetime
+>20261207T152406,21+01</datetime><datetime>20261207T153623,77+01</datetime><datetime
+>20261207T154609,84+01</datetime><datetime>20261207T154737,49+01</datetime><datetime
+>20261207T155034,83+01</datetime><datetime>20261207T155142,74+01</datetime><datetime
+>20261207T155309,87+01</datetime><datetime>20261207T160430,84+01</datetime><datetime
+>20261208T131543,95+01</datetime><datetime>20261208T131959,13+01</datetime><datetime
+>20261208T132308,53+01</datetime><datetime>20261208T132442,79+01</datetime><datetime
+>20261208T132612,04+01</datetime><datetime>20261208T132800,34+01</datetime><datetime
+>20261208T133043,67+01</datetime><datetime>20261208T133148,05+01</datetime><datetime
+>20261208T140307,77+01</datetime><datetime>20261208T140404,44+01</datetime><datetime
+>20261208T140432,63+01</datetime></revisions>
+<item name='Body'><richtext>
+<pardef id='1' leftmargin='0' keepwithnext='true' keeptogether='true'/>
+<par def='1'><run><font size='9pt' style='bold' name='Helvetica Neue' pitch='variable'
+ truetype='false' familyid='20'/>Technitium DNS Server</run></par>
+<par def='1'><run><font size='9pt' name='Helvetica Neue' pitch='variable'
+ truetype='false' familyid='20'/>Local installed DNS server do handle DNS01 requests for Let's encrypt</run><run
+><font size='9pt' name='Helvetica Neue' pitch='variable' truetype='false'
+ familyid='20'/><break/>Test <break/><break/>On the operations tab update with the ipadress of the Technitium API endpoint URL<break
+/>Verify from the machine that you can reach endpoint:port/api and get a response.</run></par>
+<table minrowheight='0.2500in' cellbordercolor='#c6c6c6' leftmargin='0' widthtype='fixedleft'
+ rowspacing='0.0500in' refwidth='9.8431in'><tablecolumn width='1.9688in'/><tablecolumn
+ width='7.8743in'/>
+<tablerow>
+<tablecell columnspan='2' borderwidth='0px'>
+<pardef id='3' leftmargin='0' spacebefore='2' spaceafter='1.5' keepwithnext='true'
+ keeptogether='true'/>
+<par def='3'><run><font size='12pt' name='Helvetica Neue' pitch='variable'
+ truetype='false' familyid='20' color='#191919'/>Configuration Values</run></par></tablecell></tablerow>
+<tablerow>
+<tablecell valign='center' borderwidth='0px 0px 1px' bgcolor='white'>
+<pardef id='4' leftmargin='0.1201in' keepwithnext='true' keeptogether='true'/>
+<par def='4'><run><font size='9pt' style='bold' name='Helvetica Neue' pitch='variable'
+ truetype='false' familyid='20'/>DNS zone:</run></par></tablecell>
+<tablecell valign='center' borderwidth='0px 0px 1px' bgcolor='white'>
+<pardef id='5' leftmargin='0' keepwithnext='true' keeptogether='true'/>
+<par def='5'><run><font size='9pt' name='Helvetica Neue' pitch='variable'
+ truetype='false' familyid='20'/>your subdomain</run></par></tablecell></tablerow>
+<tablerow>
+<tablecell valign='center' borderwidth='1px 0px' bgcolor='white'>
+<par def='4'><run><font size='9pt' style='bold' name='Helvetica Neue' pitch='variable'
+ truetype='false' familyid='20'/>User name:</run></par></tablecell>
+<tablecell valign='center' borderwidth='1px 0px' bgcolor='white'>
+<pardef id='6' leftmargin='0' rightmargin='7.8063in' keepwithnext='true' keeptogether='true'/>
+<par def='6'><run><font size='9pt' name='Helvetica Neue' pitch='variable'
+ truetype='false' familyid='20'/></run></par></tablecell></tablerow>
+<tablerow>
+<tablecell valign='center' borderwidth='1px 0px' bgcolor='white'>
+<par def='4'><run><font size='9pt' style='bold' name='Helvetica Neue' pitch='variable'
+ truetype='false' familyid='20'/>Email address:</run></par></tablecell>
+<tablecell valign='center' borderwidth='1px 0px' bgcolor='white'>
+<par def='6'><run><font size='9pt' name='Helvetica Neue' pitch='variable'
+ truetype='false' familyid='20'/></run></par></tablecell></tablerow>
+<tablerow>
+<tablecell valign='center' borderwidth='1px 0px' bgcolor='white'>
+<par def='4'><run><font size='9pt' style='bold' name='Helvetica Neue' pitch='variable'
+ truetype='false' familyid='20'/>Password:</run></par></tablecell>
+<tablecell valign='center' borderwidth='1px 0px' bgcolor='white'>
+<par def='5'><run><font size='9pt' name='Helvetica Neue' pitch='variable'
+ truetype='false' familyid='20'/></run></par></tablecell></tablerow>
+<tablerow>
+<tablecell valign='center' borderwidth='1px 0px' bgcolor='white'>
+<pardef id='7' leftmargin='0.1201in' keepwithnext='true' keeptogether='true'/>
+<par def='7'><run><font size='9pt' style='bold' name='Helvetica Neue' pitch='variable'
+ truetype='false' familyid='20'/>Authorization key:</run></par></tablecell>
+<tablecell valign='center' borderwidth='1px 0px' bgcolor='white'>
+<par def='6'><run><font size='9pt' name='Helvetica Neue' pitch='variable'
+ truetype='false' familyid='20'/>&lt;Your Auth Key from Technitium&gt;</run></par></tablecell></tablerow>
+<tablerow>
+<tablecell valign='center' borderwidth='1px 0px 0px' bgcolor='white'>
+<par def='7'><run><font size='9pt' style='bold' name='Helvetica Neue' pitch='variable'
+ truetype='false' familyid='20'/>Authorization token:</run></par></tablecell>
+<tablecell valign='center' borderwidth='1px 0px 0px' bgcolor='white'>
+<par def='5'><run><font size='9pt' name='Helvetica Neue' pitch='variable'
+ truetype='false' familyid='20'/>&lt;Your Auth Token from Technitium&gt;</run></par></tablecell></tablerow>
+<tablerow>
+<tablecell borderwidth='1px 0px 0px' bgcolor='white'>
+<pardef id='8' leftmargin='0.1201in' keepwithnext='true' keeptogether='true'/>
+<par def='8'><run><font size='9pt' style='bold' name='Helvetica Neue' pitch='variable'
+ truetype='false' familyid='20'/>Custom value:</run></par></tablecell>
+<tablecell borderwidth='1px 0px 0px' bgcolor='white'>
+<pardef id='9' keepwithnext='true' keeptogether='true'/>
+<par def='9'><run><font size='9pt' name='Helvetica Neue' pitch='variable'
+ truetype='false' familyid='20'/></run></par></tablecell></tablerow></table>
+<par def='1'><run><font size='9pt' name='Helvetica Neue' pitch='variable'
+ truetype='false' familyid='20'/></run></par></richtext></item>
+<item name='DnsProviderType'><text>H</text></item>
+<item name='cfg_DnsProviderDelay'><number>80</number></item>
+<item name='EnableTracing'><text>2</text></item>
+<item name='ReqLookupHttpType'><text>G</text></item>
+<item name='ReqQryAddHttpType'><text/></item>
+<item name='ReqAddHttpType'><text>P</text></item>
+<item name='ReqQryDelHttpType'><text>G</text></item>
+<item name='ReqDelHttpType'><text>P</text></item>
+<item name='Comments'><richtext>
+<pardef id='10' keepwithnext='true' keeptogether='true'><code event='hidewhen'
+ enabled='false'><formula>FP_Server_Scope = "1"</formula></code></pardef>
+<par def='10'><run><font size='9pt' name='Helvetica Neue' pitch='variable'
+ truetype='false' familyid='20'/></run></par></richtext></item>
+<item name='AdminAccess' authors='true' names='true' protected='true'><text
+>[Administrator]</text></item>
+<item name='DnsProviderConfigName'><text>Technitum DNS</text></item>
+<item name='ProviderName'><text>Technitium</text></item>
+<item name='Website'><text>https://technitium.com/dns/</text></item>
+<item name='DocumentationURL'><text>https://github.com/TechnitiumSoftware/DnsServer/blob/master/APIDOCS.md?open#api-request</text></item>
+<item name='Version'><text>1.0</text></item>
+<item name='Author'><text>Fredrik Norling (https://xpagedeveloper.com)</text></item>
+<item name='ReferenceURL'><text/></item>
+<item name='StatusFormula'><text>ret_AddStatus</text></item>
+<item name='cfg_URL'><text>http://&lt;ipAdress DNS&gt;:5380/</text></item>
+<item name='ReqLookupUrlFormula'><text>D := @Left(param_Hostname; "." + param_RegisteredDomain)<break
+/>+ "." + cfg_DnsZone;<break/><break/>cfg_URL + "api/zones/records/get?domain=" +<break
+/>@URLEncode("UTF-8"; D) +<break/>"&amp;zone=" + cfg_DnsZone +<break/>"&amp;listZone=false"</text></item>
+<item name='ReqLookupHeaderFormula'><text>"Authorization: Bearer " + cfg_AuthToken</text></item>
+<item name='ReqLookupPostDataFormula'><text/></item>
+<item name='ReqLookupCustomFormula'><text/></item>
+<item name='ReqQryAddUrlFormula'><text/></item>
+<item name='ReqQryAddHeaderFormula'><text/></item>
+<item name='ReqQryAddPostDataFormula'><text/></item>
+<item name='ReqAddUrlFormula'><text>cfg_URL + "api/zones/records/add"</text></item>
+<item name='ReqAddHeaderFormula'><text>("Authorization: Bearer " + cfg_AuthToken):("Content-Type: application/x-www-form-urlencoded")</text></item>
+<item name='ReqAddPostDataFormula'><text>D := @Left(param_Hostname; "." + param_RegisteredDomain)<break
+/>+ "." + cfg_DnsZone;<break/><break/>"zone=" + cfg_DnsZone +<break/>"&amp;domain=" + @URLEncode("UTF-8"; D) +<break
+/>"&amp;type=TXT" +<break/>"&amp;text=" + @URLEncode("UTF-8"; param_DnsTxtValue) +<break
+/>"&amp;ttl=60" +<break/>"&amp;overwrite=false"</text></item>
+<item name='ReqQryDelUrlFormula'><text>D := @Left(param_Hostname; "." + param_RegisteredDomain)<break
+/>+ "." + cfg_DnsZone;<break/>cfg_URL + "api/zones/records/get?domain=" +<break
+/>@URLEncode("UTF-8"; D) +<break/>"&amp;zone=" + cfg_DnsZone +<break/>"&amp;listZone=false"</text></item>
+<item name='ReqQryDelHeaderFormula'><text>("Authorization: Bearer " + cfg_AuthToken):("Content-Type: application/x-www-form-urlencoded")</text></item>
+<item name='ReqQryDelPostDataFormula'><text/></item>
+<item name='ReqDelUrlFormula'><text>cfg_URL + "api/zones/records/delete"</text></item>
+<item name='ReqDelHeaderFormula'><text>("Authorization: Bearer " + cfg_AuthToken):("Content-Type: application/x-www-form-urlencoded")</text></item>
+<item name='ReqDelPostDataFormula'><text>D := @Left(param_Hostname; "." + param_RegisteredDomain)<break
+/>+ "." + cfg_DnsZone;<break/>"zone=" + cfg_DnsZone +<break/>"&amp;domain=" + @URLEncode("UTF-8"; D) +<break
+/>"&amp;type=TXT" +<break/>"&amp;text=" + @URLEncode("UTF-8"; param_DnsTxtValue)</text></item>
+<item name='CommandAddFormula'><text/></item>
+<item name='CommandDelFormula'><text/></item>
+<item name='CommandEnvFormula'><text/></item>
+<item name='AgentDatabase'><text/></item>
+<item name='AgentAddName'><text/></item>
+<item name='AgentDelName'><text/></item></document>
+</database>
+
