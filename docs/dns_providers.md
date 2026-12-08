@@ -156,6 +156,15 @@ As soon a DNS domain is migrated, the new API is required.
 
 [Download DXL](https://github.com/HCL-TECH-SOFTWARE/domino-cert-manager/blob/main/dns-providers/ionos_cloud/certstore_ionos_cloud.dxl)
 
+## Technitium DNS
+[Technitium] (https://technitium.com/dns/) is a open source DNS server for local installation on Windows, Linux, macOS and Raspberry Pi or using docker.
+
+### Main features
+  - DNS service
+  - Local installation
+  - Wide support for platforms
+  - Easy to setup
+
 
 ## Support
 
